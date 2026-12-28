@@ -19,11 +19,14 @@ const WS_URL = "wss://24data.ptfs.app/wss";
 const DOUBLE_CLICK_MS = 300;
 const DOUBLE_CLICK_DISTANCE = 200;
 
-// const gameCoords = {
-//     top_left:     { x: -49222.1, y: -45890.8},
-//     bottom_right: { x:  47132.9, y:  46139.2},
-// };
-// const gameSize = {x: 96355, y: 92030};
+// Game Coords (studs):
+// x₁: -49222.1
+// y₁: -45862.4
+// x₂:  47132.9
+// y₂:  46139.2
+// w:   96355.0
+// h:   92001.6
+
 const antialias = false;
 
 (async () => {
